@@ -33,20 +33,16 @@
             <input type="number" placeholder="Enter budget here Ex:(5000)" id="budget" class="form-control w-70 mt-4"> 
         </div>
 
-    <div class="container mt-5 d-flex justify-content-center gap-4">            
-            <button class="btn btn-primary" onclick=""> Brand & Discounts </button>
-            <button class="btn btn-primary" onclick=""> Store Location </button>
+    <div class="container mt-5 d-flex gap-4">            
+            <button class="btn btn-primary" onclick="buttonDiscount()"> Brand & Discounts </button>
+                <div id="disc-box"> </div>
+            <button class="btn btn-primary" onclick="getLocation()"> Store Location </button>
+                <div id="store-loc"> </div>
             <button class="btn btn-primary" onclick="window.location.reload()"> Refresh </button>
    
         </div>
 <br> 
-        <div class="container bg-secondary">
-            <h4 class="text-white">Recommended Brands</h4>
 
-            <button class="btn btn-primary mt-3"> Acer </button>
-            <button class="btn btn-primary mt-3"> Lenovo </button>
-            <button class="btn btn-primary mt-3"> HP </button>
-        </div>
     </main>
     
     <footer>
